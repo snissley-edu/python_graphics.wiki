@@ -1,5 +1,5 @@
 1. Overview
-2. GraphWin Object & Methods
+2. [GraphWin Objects & Methods](https://github.com/snissley-edu/python_graphics/wiki/GraphWin-Object-&-Methods)
 3. Graphics Objects & Methods
 4. Entry Objects & Methods
 5. Image Objects & methods
